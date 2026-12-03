@@ -1,20 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <updates>
-    <projectm>
-        <update
-            updateVersion="4.00"
-            length="547051"
-            md5="ce7bf302e0eacbc192a587e75e698ab">
-
-            <baseVersionsSupported>
-                <baseVersion>*</baseVersion>
-            </baseVersionsSupported>
-
-            <url>
-https://dccrx.github.io/projectrx-update/projectrx.zip
-            </url>
-
-        </update>
-    </projectm>
+  <game>
+    <update updateVersion="4.00" length="529148" md5="7961a7ddca14282aba75efaad8e256f2">
+      <baseVersionsSupported><baseVersion>0.01</baseVersion></baseVersionsSupported>
+      <url>https://raw.githubusercontent.com/dccrx/projectrx-update/main/pmupdate-0.01-4.00.7z</url>
+    </update>
+  </game>
 </updates>
